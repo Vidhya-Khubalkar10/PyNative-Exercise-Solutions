@@ -9,6 +9,13 @@
  
 # Expected Output: evitanYP
 
-str1 = input("Enter: ")
-print(str1)
-print("Reversed String:", str1[::-1])
+# str1 = input("Enter: ")
+# print(str1)
+# print("Reversed String:", str1[::-1])
+
+number = int(input("Enter The factorial number: "))
+n = 1
+for i in range(1, number+1):
+        n = i * (number)
+
+print(n)
